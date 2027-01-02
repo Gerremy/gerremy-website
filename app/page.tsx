@@ -3,13 +3,15 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="flex-col font-heading pt-2 pl-6">
+      {/*Navbar*/}
       <div className="flex justify-between">
         <img className="w-1/6 bg-black" src="logo.png" alt="Gerremy's Website"/>
         <button className="w-1/6 bg-white">Download Resume</button>
-        <button className="w-1/6 bg-white">GitHub</button>
+        <a className="w-1/6 bg-white flex items-center justify-center" href="https://github.com/Gerremy">GitHub</a>
         <button className="w-1/6 bg-white">Linkedin</button>
         <button className="w-1/6 mr-6 bg-white">Email</button>
       </div>
+      {/*Homepage Introduction */}
       <div className="flex justify-between pt-6 pr-12">
         <div>
           <h1 className="text-[36px] -mb-4 font-accent">Hello, I'm</h1>
